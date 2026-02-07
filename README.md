@@ -1,16 +1,77 @@
-# React + Vite
+# Futuristic Web with 3D Robot
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interactive agency-style website featuring a 3D robot hero, smooth animations, and modern UI — built with React, Vite, and Three.js via `@react-three/fiber`.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Interactive 3D robot model with camera and head tracking
+- Smooth UI animations with Framer Motion
+- Responsive layout and navigation (Home, Services, Projects, Contact)
+- Fast dev/build pipeline powered by Vite
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19, Vite 7
+- Three.js, `@react-three/fiber`, `@react-three/drei`
+- Framer Motion
+- React Router
 
-## Expanding the ESLint configuration
+## Quick Start
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+# Install dependencies
+npm install
+
+# Start dev server
+npm run dev
+
+# Build for production
+npm run build
+
+# Preview the production build
+npm run preview
+```
+
+By default Vite serves on port 5173; if busy, it will choose the next available port (e.g., 5174).
+
+## Assets
+
+- 3D model: place at `public/models/robo.glb`.
+- Large assets (>50 MB) are supported but consider using [Git LFS](https://git-lfs.github.com/) to manage them efficiently.
+
+## Project Structure
+
+```
+eslint.config.js
+index.html
+package.json
+vite.config.js
+public/
+	models/
+src/
+	App.css
+	App.jsx
+	index.css
+	main.jsx
+	assets/
+	components/
+		Footer.jsx
+		Hero3D.jsx
+		Navbar.jsx
+	pages/
+		Contact.jsx
+		Home.jsx
+		Projects.jsx
+		Services.jsx
+	styles/
+		global.css
+```
+
+## Deployment
+
+- Run `npm run build` to generate the `dist/` folder.
+- Host `dist/` on any static hosting provider (Netlify, Vercel, GitHub Pages).
+
+## Credits
+
+Inspired by interactive 3D web experiences and refined for agency-style presentations.
